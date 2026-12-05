@@ -1579,8 +1579,9 @@
                 {
                     "type": [
                         "string",
-                        "integer",
-                        "boolean"
+                        "number",
+                        "boolean",
+                        "null"
                     ]
                 }
             ]
